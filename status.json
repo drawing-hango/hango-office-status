@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20 19:55",
+  "updated": "2026-12-20 21:10",
   "staff": [
     {
       "id": "hango",
@@ -36,8 +36,8 @@
     {
       "id": "life",
       "title": "라이프·학습실장",
-      "state": "rest",
-      "task": "대기 중",
+      "state": "work",
+      "task": "모모와 라라의 마법섬 학습 내용 만드는 중",
       "tool": "ChatGPT",
       "ask": []
     },
@@ -45,15 +45,15 @@
       "id": "hangodure",
       "title": "한고두레반장",
       "state": "work",
-      "task": "광장 소품 정리, 앉는 그림 기다리는 중",
+      "task": "은행나무 캐롤 넣음, 대표님 듣기 확인 기다림",
       "tool": "Claude",
       "ask": []
     },
     {
       "id": "dandimoa",
       "title": "단디모아반장",
-      "state": "work",
-      "task": "음성 장부 사용 중",
+      "state": "rest",
+      "task": "대기 중",
       "tool": "Codex",
       "ask": []
     },
@@ -108,16 +108,16 @@
     {
       "id": "arti",
       "title": "아티",
-      "state": "work",
-      "task": "마법섬 웹앱·앉는 그림 작업 중",
+      "state": "rest",
+      "task": "대기 중 (ChatGPT 한도 회복 기다림)",
       "tool": "ChatGPT",
       "ask": []
     },
     {
       "id": "education",
       "title": "교육반장",
-      "state": "rest",
-      "task": "그림 준비 중",
+      "state": "work",
+      "task": "모모와 라라의 마법섬 개발 중",
       "tool": "Codex",
       "ask": []
     }
