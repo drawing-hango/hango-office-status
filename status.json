@@ -1,0 +1,158 @@
+{
+  "updated": "2026-12-20 19:55",
+  "staff": [
+    {
+      "id": "hango",
+      "title": "한고 대표",
+      "state": "work",
+      "task": "대표실에서 오피스를 둘러보는 중",
+      "tool": "",
+      "ask": []
+    },
+    {
+      "id": "vice-president",
+      "title": "부사장",
+      "state": "work",
+      "task": "한고두레 광장 다듬기 진행 챙기기",
+      "tool": "Claude",
+      "ask": []
+    },
+    {
+      "id": "makon",
+      "title": "마콘실장",
+      "state": "rest",
+      "task": "대기 중",
+      "tool": "ChatGPT",
+      "ask": []
+    },
+    {
+      "id": "planning",
+      "title": "기획실장",
+      "state": "rest",
+      "task": "대기 중",
+      "tool": "ChatGPT",
+      "ask": []
+    },
+    {
+      "id": "life",
+      "title": "라이프·학습실장",
+      "state": "rest",
+      "task": "대기 중",
+      "tool": "ChatGPT",
+      "ask": []
+    },
+    {
+      "id": "hangodure",
+      "title": "한고두레반장",
+      "state": "work",
+      "task": "광장 소품 정리, 앉는 그림 기다리는 중",
+      "tool": "Claude",
+      "ask": []
+    },
+    {
+      "id": "dandimoa",
+      "title": "단디모아반장",
+      "state": "work",
+      "task": "음성 장부 사용 중",
+      "tool": "Codex",
+      "ask": []
+    },
+    {
+      "id": "research",
+      "title": "조사반장",
+      "state": "rest",
+      "task": "대기 중",
+      "tool": "Gemini",
+      "ask": []
+    },
+    {
+      "id": "editing",
+      "title": "편집실장",
+      "state": "rest",
+      "task": "1월부터 출근",
+      "tool": "",
+      "ask": []
+    },
+    {
+      "id": "reels",
+      "title": "릴스반장",
+      "state": "rest",
+      "task": "1월부터 출근",
+      "tool": "",
+      "ask": []
+    },
+    {
+      "id": "shorts",
+      "title": "쇼츠반장",
+      "state": "rest",
+      "task": "1월부터 출근",
+      "tool": "",
+      "ask": []
+    },
+    {
+      "id": "longform",
+      "title": "롱폼반장",
+      "state": "rest",
+      "task": "1월부터 출근",
+      "tool": "",
+      "ask": []
+    },
+    {
+      "id": "muse-secretary",
+      "title": "뮤비서",
+      "state": "work",
+      "task": "마법섬 미니게임·오피스 새 배치 작업 중",
+      "tool": "Muse",
+      "ask": []
+    },
+    {
+      "id": "arti",
+      "title": "아티",
+      "state": "work",
+      "task": "마법섬 웹앱·앉는 그림 작업 중",
+      "tool": "ChatGPT",
+      "ask": []
+    },
+    {
+      "id": "education",
+      "title": "교육반장",
+      "state": "rest",
+      "task": "그림 준비 중",
+      "tool": "Codex",
+      "ask": []
+    }
+  ],
+  "board": {
+    "todo": [
+      "한고두레 그림 넣기 마감 (12/22 밤)",
+      "한고두레 테스트·초대장 (12/23)",
+      "한고두레 크리스마스 오픈 (12/24 밤)",
+      "원데이 수업 신청 이유 물어보기",
+      "토리움·화실화실 비전보드판 완성",
+      "네이버 플레이스 수업 사진 새로 올리기"
+    ],
+    "doing": [
+      "한고두레 크리스마스 광장 다듬기",
+      "영상편집기: 편집 공식 v1 만들기",
+      "HANGO SCHOOL: 영어 진단과 커리큘럼",
+      "화실화실 1월 특강 준비",
+      "당근 2차 광고 결과 확인",
+      "새 수익 모델 찾기",
+      "영어·오픽 진단",
+      "완벽한 원시인: 작고 소소한 습관"
+    ],
+    "done": [
+      "12월 달력 특강",
+      "2027 수강생 달력 인쇄 맡김",
+      "폰 파일·SSD 정리 체계 완성",
+      "채팅방 내용 본부 폴더로 이사",
+      "한고 오피스 직원 구성 확정"
+    ],
+    "hold": [
+      "매그챌 상품화",
+      "책 (POD) 원고 다시 보기",
+      "뮤비서 인스타 담당 시작 시기",
+      "자기 확언 영상 챌린지 (진행 안 함)"
+    ]
+  }
+}
