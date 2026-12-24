@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24 08:51",
+  "updated": "2026-12-24 09:27",
   "staff": [
     {
       "id": "hango",
@@ -7,9 +7,7 @@
       "state": "work",
       "task": "대표실에서 오피스를 둘러보는 중",
       "tool": "",
-      "ask": [
-        "ChatGPT 방 4개로 합칠지 정하기"
-      ]
+      "ask": []
     },
     {
       "id": "vice-president",
