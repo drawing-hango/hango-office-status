@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24 09:27",
+  "updated": "2026-12-26 20:24",
   "staff": [
     {
       "id": "hango",
@@ -13,7 +13,7 @@
       "id": "vice-president",
       "title": "부사장",
       "state": "work",
-      "task": "공원 눈길 작업 챙기는 중",
+      "task": "한고두레와 수강노트 챙기는 중",
       "tool": "Claude",
       "ask": []
     },
@@ -45,9 +45,11 @@
       "id": "hangodure",
       "title": "한고두레반장",
       "state": "work",
-      "task": "원래 길 자리에 눈길 입히는 중",
+      "task": "마을 화면 손으로 확대하기 만드는 중",
       "tool": "Claude",
-      "ask": []
+      "ask": [
+        "다리 놓을 자리를 그림판으로 표시하기"
+      ]
     },
     {
       "id": "dandimoa",
@@ -101,7 +103,7 @@
       "id": "muse-secretary",
       "title": "뮤비서",
       "state": "work",
-      "task": "가족용 보드 만드는 중",
+      "task": "화실 수강노트 작업 중",
       "tool": "Muse",
       "ask": []
     },
@@ -117,7 +119,7 @@
       "id": "education",
       "title": "교육반장",
       "state": "rest",
-      "task": "마법섬 완성, 시험 플레이 의견 기다림",
+      "task": "마법섬은 쉬는 중",
       "tool": "Codex",
       "ask": []
     }
